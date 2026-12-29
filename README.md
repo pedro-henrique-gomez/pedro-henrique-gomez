@@ -14,8 +14,8 @@ Atualmente, apoio iniciativas de organização e estruturação de TI no ambient
 
 | Área | Conhecimentos e ferramentas |
 | --- | --- |
-| Infraestrutura e redes | TCP/IP, endereçamento IP, redes locais, Cisco Packet Tracer, switches e roteadores |
-| Segurança da informação | Fundamentos, conscientização, controle de acesso e planejamento de backup |
+| Infraestrutura e redes | TCP/IP, endereçamento IP, redes locais, VLANs, sub-redes, Cisco Packet Tracer, switches e roteadores |
+| Segurança da informação | Fundamentos, conscientização, controle de acesso, segmentação de redes e planejamento de backup |
 | Desenvolvimento | JavaScript, TypeScript, React, HTML, CSS, Node.js |
 | Dados e automação | Python, SQL, PostgreSQL, Supabase, Power BI, Excel, Git |
 
@@ -32,11 +32,11 @@ Atualmente, apoio iniciativas de organização e estruturação de TI no ambient
 
 - **Bacharelado em Ciência da Computação** — Estácio (em andamento).
 - **Redes: dos conceitos iniciais à criação de uma intranet** — Alura, concluído em dezembro de 2026. [Certificado](https://cursos.alura.com.br/certificate/c0cac44b-b0f1-48e0-8fd2-579ba34d83fe)
-- **Redes: construindo um projeto com VLANs, políticas de acesso e conexão com internet** — Alura (em andamento).
+- **Redes: construindo um projeto com VLANs, políticas de acesso e conexão com internet** — Alura, concluído em 29 de dezembro de 2026 (8h). [Certificado](https://cursos.alura.com.br/certificate/98aa15ca-e114-45fb-a16a-63ab7434710e)
 - **Cursor com Python: desenvolvimento inteligente com IA** — Santander Open Academy, 2025.
 
 ## Próximos passos
 
-Aprofundar os estudos em segmentação de redes, administração de servidores, segurança e documentação técnica, construindo laboratórios próprios com dados e topologias fictícios.
+Aplicar os conhecimentos de VLANs e sub-redes em laboratórios e aprofundar os estudos em segmentação de redes, administração de servidores, segurança e documentação técnica, construindo laboratórios próprios com dados e topologias fictícios.
 
 **Vamos conversar?** [Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/pedro-henrique-gomez/).
